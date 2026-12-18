@@ -1,0 +1,4 @@
+# Optional neural embeddings provider. Not required for tests/evaluation.
+sentence-transformers>=3.0
+# Optional pgvector client for db/pgvector.sql deployments.
+psycopg[binary]>=3.2

@@ -1,0 +1,11 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_DB: rag
+      POSTGRES_USER: rag
+      POSTGRES_PASSWORD: rag-local-only
+    ports:
+      - "5433:5432"
+    volumes:
+      - ./db/pgvector.sql:/docker-entrypoint-initdb.d/001-pgvector.sql:ro

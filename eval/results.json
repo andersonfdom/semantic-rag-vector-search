@@ -1,0 +1,389 @@
+[
+  {
+    "method": "bm25",
+    "questions": 12,
+    "hit_at_1": 1.0,
+    "hit_at_3": 1.0,
+    "mrr_at_3": 1.0,
+    "rows": [
+      {
+        "question": "The parcel is late and the buyer was not notified. What should operations do?",
+        "expected": "delivery-delay",
+        "top3": [
+          "delivery-delay",
+          "whatsapp-orders",
+          "stock-sync"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "Inventory amounts disagree across sales channels and the ERP. How do we recover safely?",
+        "expected": "stock-sync",
+        "top3": [
+          "stock-sync",
+          "legacy-modernization",
+          "whatsapp-orders"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "How do we stop customer requests from getting lost in chat conversations?",
+        "expected": "whatsapp-orders",
+        "top3": [
+          "whatsapp-orders",
+          "api-timeout",
+          "delivery-delay"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "A card charge failed. How can the customer try again without being charged twice?",
+        "expected": "payment-retry",
+        "top3": [
+          "payment-retry",
+          "stock-sync",
+          "delivery-delay"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "A third-party service keeps timing out. What retry and protection strategy applies?",
+        "expected": "api-timeout",
+        "top3": [
+          "api-timeout",
+          "payment-retry",
+          "stock-sync"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "How do we prove a database copy can actually be recovered?",
+        "expected": "database-backup",
+        "top3": [
+          "database-backup",
+          "delivery-delay",
+          "whatsapp-orders"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "How can we replace an old system gradually without a risky big-bang rewrite?",
+        "expected": "legacy-modernization",
+        "top3": [
+          "legacy-modernization",
+          "delivery-delay",
+          "whatsapp-orders"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "Who coordinates updates while production is down and what should be communicated?",
+        "expected": "incident-communication",
+        "top3": [
+          "incident-communication",
+          "whatsapp-orders",
+          "stock-sync"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "How should a product price change reach every sales channel consistently?",
+        "expected": "catalog-prices",
+        "top3": [
+          "catalog-prices",
+          "whatsapp-orders",
+          "stock-sync"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "How can a clinic reduce missed appointments with confirmations and rescheduling?",
+        "expected": "appointment-reminders",
+        "top3": [
+          "appointment-reminders",
+          "delivery-delay",
+          "whatsapp-orders"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "How do we match orders, payments and tax documents and flag differences?",
+        "expected": "invoice-reconciliation",
+        "top3": [
+          "invoice-reconciliation",
+          "whatsapp-orders",
+          "stock-sync"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "How often should operator permissions be reviewed and what must be removed?",
+        "expected": "access-review",
+        "top3": [
+          "access-review",
+          "catalog-prices",
+          "whatsapp-orders"
+        ],
+        "rank": 1
+      }
+    ]
+  },
+  {
+    "method": "tfidf",
+    "questions": 12,
+    "hit_at_1": 1.0,
+    "hit_at_3": 1.0,
+    "mrr_at_3": 1.0,
+    "rows": [
+      {
+        "question": "The parcel is late and the buyer was not notified. What should operations do?",
+        "expected": "delivery-delay",
+        "top3": [
+          "delivery-delay",
+          "whatsapp-orders",
+          "stock-sync"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "Inventory amounts disagree across sales channels and the ERP. How do we recover safely?",
+        "expected": "stock-sync",
+        "top3": [
+          "stock-sync",
+          "legacy-modernization",
+          "whatsapp-orders"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "How do we stop customer requests from getting lost in chat conversations?",
+        "expected": "whatsapp-orders",
+        "top3": [
+          "whatsapp-orders",
+          "api-timeout",
+          "delivery-delay"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "A card charge failed. How can the customer try again without being charged twice?",
+        "expected": "payment-retry",
+        "top3": [
+          "payment-retry",
+          "delivery-delay",
+          "stock-sync"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "A third-party service keeps timing out. What retry and protection strategy applies?",
+        "expected": "api-timeout",
+        "top3": [
+          "api-timeout",
+          "payment-retry",
+          "stock-sync"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "How do we prove a database copy can actually be recovered?",
+        "expected": "database-backup",
+        "top3": [
+          "database-backup",
+          "delivery-delay",
+          "whatsapp-orders"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "How can we replace an old system gradually without a risky big-bang rewrite?",
+        "expected": "legacy-modernization",
+        "top3": [
+          "legacy-modernization",
+          "delivery-delay",
+          "whatsapp-orders"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "Who coordinates updates while production is down and what should be communicated?",
+        "expected": "incident-communication",
+        "top3": [
+          "incident-communication",
+          "whatsapp-orders",
+          "stock-sync"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "How should a product price change reach every sales channel consistently?",
+        "expected": "catalog-prices",
+        "top3": [
+          "catalog-prices",
+          "whatsapp-orders",
+          "stock-sync"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "How can a clinic reduce missed appointments with confirmations and rescheduling?",
+        "expected": "appointment-reminders",
+        "top3": [
+          "appointment-reminders",
+          "delivery-delay",
+          "whatsapp-orders"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "How do we match orders, payments and tax documents and flag differences?",
+        "expected": "invoice-reconciliation",
+        "top3": [
+          "invoice-reconciliation",
+          "whatsapp-orders",
+          "stock-sync"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "How often should operator permissions be reviewed and what must be removed?",
+        "expected": "access-review",
+        "top3": [
+          "access-review",
+          "catalog-prices",
+          "whatsapp-orders"
+        ],
+        "rank": 1
+      }
+    ]
+  },
+  {
+    "method": "embeddings-lsa",
+    "questions": 12,
+    "hit_at_1": 1.0,
+    "hit_at_3": 1.0,
+    "mrr_at_3": 1.0,
+    "rows": [
+      {
+        "question": "The parcel is late and the buyer was not notified. What should operations do?",
+        "expected": "delivery-delay",
+        "top3": [
+          "delivery-delay",
+          "whatsapp-orders",
+          "legacy-modernization"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "Inventory amounts disagree across sales channels and the ERP. How do we recover safely?",
+        "expected": "stock-sync",
+        "top3": [
+          "stock-sync",
+          "legacy-modernization",
+          "delivery-delay"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "How do we stop customer requests from getting lost in chat conversations?",
+        "expected": "whatsapp-orders",
+        "top3": [
+          "whatsapp-orders",
+          "api-timeout",
+          "delivery-delay"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "A card charge failed. How can the customer try again without being charged twice?",
+        "expected": "payment-retry",
+        "top3": [
+          "payment-retry",
+          "delivery-delay",
+          "stock-sync"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "A third-party service keeps timing out. What retry and protection strategy applies?",
+        "expected": "api-timeout",
+        "top3": [
+          "api-timeout",
+          "payment-retry",
+          "incident-communication"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "How do we prove a database copy can actually be recovered?",
+        "expected": "database-backup",
+        "top3": [
+          "database-backup",
+          "catalog-prices",
+          "invoice-reconciliation"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "How can we replace an old system gradually without a risky big-bang rewrite?",
+        "expected": "legacy-modernization",
+        "top3": [
+          "legacy-modernization",
+          "whatsapp-orders",
+          "delivery-delay"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "Who coordinates updates while production is down and what should be communicated?",
+        "expected": "incident-communication",
+        "top3": [
+          "incident-communication",
+          "whatsapp-orders",
+          "stock-sync"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "How should a product price change reach every sales channel consistently?",
+        "expected": "catalog-prices",
+        "top3": [
+          "catalog-prices",
+          "whatsapp-orders",
+          "stock-sync"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "How can a clinic reduce missed appointments with confirmations and rescheduling?",
+        "expected": "appointment-reminders",
+        "top3": [
+          "appointment-reminders",
+          "api-timeout",
+          "invoice-reconciliation"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "How do we match orders, payments and tax documents and flag differences?",
+        "expected": "invoice-reconciliation",
+        "top3": [
+          "invoice-reconciliation",
+          "whatsapp-orders",
+          "api-timeout"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "How often should operator permissions be reviewed and what must be removed?",
+        "expected": "access-review",
+        "top3": [
+          "access-review",
+          "whatsapp-orders",
+          "catalog-prices"
+        ],
+        "rank": 1
+      }
+    ]
+  }
+]
